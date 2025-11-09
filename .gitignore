@@ -1,0 +1,12 @@
+# Gradle and Build
+.gradle/
+build/
+.idea/
+.cxx/
+out/
+app/build/
+app/.gradle/
+app/.cxx/
+local.properties
+*.iml
+.DS_Store
